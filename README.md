@@ -1,4 +1,3 @@
-# excel-data-analytics-portfolio
 # 📊 Excel & Data Analytics Portfolio
 
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat&logo=microsoftexcel&logoColor=white)
@@ -6,8 +5,9 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 Repositório com projetos práticos de análise e automação de dados
-usando Excel avançado, Power Query, VBA e Power BI. Desenvolvido
-como portfólio de transição para a área de dados/analytics.
+usando Excel avançado, Power Query, VBA e Power BI. Desenvolvido por Felipe Gomes, Analista de Dados no setor elétrico
+(Enel Distribuição São Paulo desde 2017), a partir de práticas de
+automação e análise aplicadas a dados operacionais.
 
 ---
 
