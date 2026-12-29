@@ -61,8 +61,8 @@ Aplicações práticas de fórmulas dinâmicas modernas:
 
 ## 🎯 Sobre
 
-Profissional em transição para a área de dados, com foco em
-análise, automação e visualização. Experiência prática na
-resolução de problemas reais de negócio com ferramentas
-Microsoft. Atualmente aprofundando conhecimentos em SQL e Python
-para análise de dados.
+Analista de Dados com mais de 8 anos de experiência no setor elétrico
+(Enel Distribuição São Paulo desde 2017), atuando com processos e
+dados operacionais, indicadores de gestão e automação de relatórios.
+Foco em análise, automação e visualização de dados com ferramentas
+Microsoft, SQL e Python.
